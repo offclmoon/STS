@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset + Font */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    color: #ffffff;
+    overflow-x: hidden;
+    padding-top: 100px;
+
+    background: 
+        linear-gradient(
+            rgba(6, 10, 25, 0.75),
+            rgba(6, 10, 25, 0.85)
+        ),
+        url("assets/images/bgm2.jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.glass-box{
+    margin-top: 40px;
+    width: 500px;
+    padding: 25px;
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+
+/* ========================= */
+/* NAVBAR ONLY */
+/* ========================= */
+
+.navdiv{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#navb{
+    width: 100%;
+    padding: 18px 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    background: #111827; /* solid dark so works on light pages */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#divb a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Logo */
+.navdiv > a{
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #00e5ff;
+}
+
+/* Menu */
+#ulb{
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+#ulb li a{
+    font-size: 14px;
+    letter-spacing: 1px;
+    position: relative;
+    transition: 0.3s;
+    color: white;
+}
+
+/* underline animation */
+#ulb li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: #00e5ff;
+    transition: 0.3s;
+}
+
+#ulb li a:hover::after{
+    width: 100%;
+}
+
+#ulb li a:hover{
+    color: #00e5ff;
+}
+
+.stb {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+#dbg {
+    display: cover;
+    display: transparent;
+}
+
+/* Dashboard-only background */
+.dashboard-bg {
+    min-height: 100vh;
+    background: 
+        linear-gradient(
+            rgba(6, 10, 25, 0.5),  /* adjust transparency */
+            rgba(6, 10, 25, 0.5)
+        ),
+        url("assets/images/bgm2.jfif");
+    background-size: cover;      /* cover whole screen */
+    background-position: center; /* center image */
+    background-repeat: no-repeat;
+}
+
+.ddm {
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    display: none;
+    float: left;
+    min-width: 160px;
+    padding: 5px 0;
+    margin: 2px 0 0;
+    list-style: none;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ccc;
+    border: 1px solid rgba(0, 0, 0, .15);
+    border-radius: 4px;
+
+}
+
+.menu{
+    position: relative;
+}
+
+.menu:hover .content a{
+    display: block;
+}
+
+.btn7{
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.content{
+    min-width: 200px;
+    position: absolute;
+
+}
+.content a {
+    text-decoration: none;
+    color: white;
+    background: grey;
+    padding: 8px ;
+    display: none;
+    transition: 0.3s all;
+
+}
+    .content a: hover{
+    opacity: 0.3s ;
+}
+
+
+.setbox {
+    width: 400px;
+    margin: 50px auto;      /* center the box */
+    padding: 20px;          /* space inside */
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+

@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef2f7, #cfd9ff);
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    padding: 15px;
+}
+
+/* FORM CARD */
+.form-box {
+    width: 100%;
+    padding: 35px 30px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    display: none;
+}
+
+.form-box.active {
+    display: block;
+}
+
+/* TITLE */
+h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* INPUTS */
+input,
+select {
+    width: 100%;
+    padding: 13px 14px;
+    background: #f3f5f7;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #4a6cff;
+    background: #ffffff;
+}
+
+/* MAIN BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4a6cff, #6f86ff);
+    color: #ffffff;
+    font-weight: 600;
+    margin-top: 5px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(74, 108, 255, 0.35);
+}
+
+/* TEXT */
+p {
+    font-size: 14px;
+    margin: 14px 0 8px;
+    color: #555;
+}
+
+/* SECONDARY BUTTON (Register / Login toggle) */
+p + button {
+    background: transparent;
+    color: #4a6cff;
+    border: 1px solid #4a6cff;
+    margin-top: 8px;
+}
+
+p + button:hover {
+    background: #4a6cff;
+    color: #fff;
+}
+
+/* ERROR MESSAGE */
+.error-message {
+    padding: 12px;
+    background: #ffe5e5;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #b00020;
+    text-align: center;
+    margin-bottom: 18px;
+    border: 1px solid #ffb3b3;
+}
+
+/* ===== ADMIN PAGE ONLY ===== */
+
+#admin-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef2f7, #cfd9ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* ADMIN CARD */
+#admin-page .box {
+    position: absolute;
+    width: 420px;
+    height: 300px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    z-index: -1;
+}
+
+/* ADMIN TITLE */
+#admin-page h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+#admin-page h1 span {
+    color: #4a6cff;
+}
+
+/* ADMIN SUBTITLE */
+#admin-page p {
+    font-size: 14px;
+    color: darkblue;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* ADMIN LOGOUT BUTTON */
+#admin-page button {
+    width: auto; 
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: linear-gradient(grey);
+    color: black;
+}
+
+#admin-page button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(74,108,255,0.35);
+}
+
+/* ===== USER PAGE ONLY ===== */
+
+#user-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef2f7, #cfd9ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* ADMIN CARD */
+#user-page .box {
+    position: absolute;
+    width: 420px;
+    height: 300px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    z-index: -1;
+}
+
+/* ADMIN TITLE */
+#user-page h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+#user-page h1 span {
+    color: #4a6cff;
+}
+
+/* ADMIN SUBTITLE */
+#user-page p {
+    font-size: 14px;
+    color: darkblue;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* ADMIN LOGOUT BUTTON */
+#user-page button {
+    width: auto; 
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: linear-gradient(grey);
+    color: black;
+}
+
+#user-page button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(74,108,255,0.35);
+}
+
+/* ===== DASHBOARD user LAYOUT ===== */
+
+#user-page {
+    margin: 0;
+    padding: 0;
+}
+
+/* WRAPPER */
+.dashboard {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: linear-gradient(180deg, #3f63b8, #5f7fdc);
+    padding: 25px 15px;
+    color: #fff;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+/* SIDEBAR LINKS */
+.sidebar nav a {
+    display: block;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: rgba(255,255,255,0.25);
+}
+
+/* MAIN CONTENT */
+.content {
+    flex: 1;
+    padding: 40px;
+    background: radial-gradient(circle at top left, #eaf0ff, #b9c9ff);
+}
+
+.content h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.content p {
+    color: #555;
+}
+
+/* ===== DASHBOARD admin LAYOUT ===== */
+
+#admin-page {
+    margin: 0;
+    padding: 0;
+}
+
+/* WRAPPER */
+.dashboard {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: linear-gradient(180deg, #3f63b8, #5f7fdc);
+    padding: 25px 15px;
+    color: #fff;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+/* SIDEBAR LINKS */
+.sidebar nav a {
+    display: block;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: rgba(255,255,255,0.25);
+}
+
+/* MAIN CONTENT */
+.content {
+    flex: 1;
+    padding: 40px;
+    background: radial-gradient(circle at top left, #eaf0ff, #b9c9ff);
+}
+
+.content h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.content p {
+    color: #555;
+}
